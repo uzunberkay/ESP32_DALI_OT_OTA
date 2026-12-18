@@ -1,27 +1,27 @@
 {
-  "version": "1.0.49",
-  "sha256": "7339b18bde8fffb266a1d13c545bce93243dc0fb413ef932520684af55600ef1",
+  "version": "1.0.50",
+  "sha256": "35653b5974d1c14c883a78068fcf5ec184d2d8bf75682abdbf2a3f354a409837",
   "url": "https://uzunberkay.github.io/ESP32_DALI_OT_OTA/ota/esp32c6/prod/firmware_delta_only.bin",
   "patches": [
     {
+      "base": "7339b18bde8fffb2",
+      "size": 78789
+    },
+    {
       "base": "a08b509715e68525",
-      "size": 32485
+      "size": 79766
     },
     {
       "base": "1487d21e15da099f",
-      "size": 46374
+      "size": 79985
     },
     {
       "base": "13dfd7d49955d8e1",
-      "size": 122797
+      "size": 137456
     },
     {
       "base": "d76c8b31a41f143f",
-      "size": 123100
-    },
-    {
-      "base": "a3cb8f4c0a975138",
-      "size": 123099
+      "size": 136716
     }
   ],
   "full_url": "https://uzunberkay.github.io/ESP32_DALI_OT_OTA/ota/esp32c6/prod/firmware.bin"
